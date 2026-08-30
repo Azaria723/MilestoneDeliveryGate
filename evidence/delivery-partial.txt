@@ -1,0 +1,7 @@
+PROJECT_ID: MDG-DEMO
+MILESTONE_ID: M1-EXPORT
+
+Delivery record:
+- Added command `mdg export --format json --output report.json` and a successful-export test.
+- Documentation and invalid-output-path rejection coverage are planned but are not included in this delivery.
+

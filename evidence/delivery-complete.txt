@@ -1,0 +1,9 @@
+PROJECT_ID: MDG-DEMO
+MILESTONE_ID: M1-EXPORT
+
+Delivery record:
+- Added command `mdg export --format json --output report.json`; it writes deterministic UTF-8 JSON.
+- Added automated test `test_export_json_success` validating parsed output and stable key ordering.
+- Added automated test `test_export_rejects_parent_traversal` validating invalid output paths are rejected.
+- Added documentation section "Export a report" with the exact command and generated file `report.json`.
+

@@ -1,0 +1,10 @@
+PROJECT_ID: MDG-DEMO
+MILESTONE_ID: M1-EXPORT
+
+The milestone is complete only when the delivery record demonstrates all of the following:
+1. A deterministic command exports a project report as UTF-8 JSON.
+2. Automated tests cover a successful export and rejection of an invalid output path.
+3. User-facing documentation gives the exact command and names the generated file.
+
+Screenshots, plans, and unsupported completion claims are not acceptance evidence.
+
