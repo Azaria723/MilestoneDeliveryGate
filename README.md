@@ -89,6 +89,8 @@ Observed on 2026-08-30:
 
 See [local verification](verification/local-verification.md). Studionet evidence is intentionally marked pending until an exact deployed address is tested.
 
+Pinned public fixture commit: `0fb20d1019b6a1a96113849b93a19810090716a3`. All three raw files at this commit were downloaded after push and matched the local bytes and recorded SHA-256 values exactly.
+
 ## Judge walkthrough after deployment
 
 1. Read `get_counts()` and confirm zero initial records.
@@ -103,4 +105,3 @@ See [local verification](verification/local-verification.md). Studionet evidence
 - This primitive evaluates the submitted records, not an entire repository or deployed application.
 - There is no custody or automatic payout.
 - Live deployment and Studionet lifecycle are not claimed until transaction hashes and readbacks are added to the ledger.
-

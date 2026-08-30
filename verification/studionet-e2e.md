@@ -12,9 +12,11 @@ No transaction hash, address, return value, or live verdict is claimed in this f
 | Contract address | PENDING |
 | Deployment transaction | PENDING |
 | Deployer/sponsor | PENDING |
-| Reviewed source SHA-256 | PENDING final pre-deploy hash |
+| Reviewed source SHA-256 | `26a0e53f4f04e24a792d178439a245cc478221e0e220df07f475ea3129e6b5ba` |
 | Deployed source parity | NOT CHECKED |
-| Evidence commit | PENDING public repository commit |
+| Evidence commit | `0fb20d1019b6a1a96113849b93a19810090716a3` |
+
+Public raw retrieval was verified byte-for-byte for the charter, complete delivery, and partial delivery fixtures before deployment. This is source availability proof, not on-chain execution proof.
 
 ## Planned cases
 
@@ -29,4 +31,3 @@ No transaction hash, address, return value, or live verdict is claimed in this f
 | E2E-07 | Any funded actor | `assess_delivery` | `PARTIAL`, not accept-ready | NOT RUN |
 | E2E-08 | Sponsor | `accept_delivery` then `request_revision` | Accept blocked; revision requested | NOT RUN |
 | E2E-09 | Grantee | submit second round | Old round retained, round count 2 | NOT RUN |
-
