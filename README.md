@@ -87,7 +87,7 @@ Observed on 2026-08-30:
 - GenVM validation: passed, 8 methods (`3 view`, `5 write`).
 - Python compile and ASCII scan: passed.
 
-See [local verification](verification/local-verification.md) and the [Studionet transaction/readback ledger](verification/studionet-e2e.md).
+See [local verification](verification/local-verification.md) and the [Studionet transaction/readback ledger](verification/studionet-verification.md).
 
 Pinned public fixture commit: `0fb20d1019b6a1a96113849b93a19810090716a3`. All three raw files at this commit were downloaded after push and matched the local bytes and recorded SHA-256 values exactly.
 
