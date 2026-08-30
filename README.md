@@ -87,9 +87,11 @@ Observed on 2026-08-30:
 - GenVM validation: passed, 8 methods (`3 view`, `5 write`).
 - Python compile and ASCII scan: passed.
 
-See [local verification](verification/local-verification.md). Studionet evidence is intentionally marked pending until an exact deployed address is tested.
+See [local verification](verification/local-verification.md) and the [Studionet transaction/readback ledger](verification/studionet-e2e.md).
 
 Pinned public fixture commit: `0fb20d1019b6a1a96113849b93a19810090716a3`. All three raw files at this commit were downloaded after push and matched the local bytes and recorded SHA-256 values exactly.
+
+Live Studionet contract: [`0x788cA21C916358e6A7cbBE8C1249db095909a1Af`](https://explorer-studio.genlayer.com/address/0x788cA21C916358e6A7cbBE8C1249db095909a1Af). Deployed-source SHA-256 parity is exact. The live run completed a `COMPLETE` acceptance branch and a `PARTIAL -> blocked acceptance -> revision -> COMPLETE` recovery branch, including wrong-actor and no-mutation readbacks.
 
 ## Judge walkthrough after deployment
 
@@ -104,4 +106,4 @@ Pinned public fixture commit: `0fb20d1019b6a1a96113849b93a19810090716a3`. All th
 - GitHub availability and model consensus can make a round `UNRESOLVED`; the contract deliberately fails closed.
 - This primitive evaluates the submitted records, not an entire repository or deployed application.
 - There is no custody or automatic payout.
-- Live deployment and Studionet lifecycle are not claimed until transaction hashes and readbacks are added to the ledger.
+- The deployment transaction hash was not returned by the SDK inspection and is therefore not claimed; the exact address, source hash parity, lifecycle transaction hashes, and authoritative readbacks are recorded.

@@ -34,8 +34,8 @@ It does not reuse the `ConsentPurposeBoundary` object model. There is no consent
 ## Submission gates
 
 - Local lint/tests/validation: complete.
-- Public repository and full fixture commit: pending user-created GitHub repository.
-- Studio deployment/source parity: pending.
-- Studionet positive and negative lifecycle: pending deployment.
-- Transaction/readback ledger: template ready, intentionally contains no fabricated hashes.
-
+- Public repository and full fixture commit: complete.
+- Studio deployment/source parity: exact SHA-256 match at `0x788cA21C916358e6A7cbBE8C1249db095909a1Af`.
+- Studionet positive lifecycle: `COMPLETE -> sponsor acceptance -> closed` passed.
+- Studionet negative/remediation lifecycle: `PARTIAL -> acceptance blocked -> revision round 2 -> COMPLETE -> closed` passed.
+- Transaction/readback ledger: 13 finalized lifecycle transactions recorded; deployment hash remains explicitly unknown rather than fabricated.
